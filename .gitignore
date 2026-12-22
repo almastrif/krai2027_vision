@@ -1,0 +1,96 @@
+# Virtual environment
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Raw assets (video, gambar mentah) - folder tetap ada
+raw_assets/**
+!raw_assets/**/
+!raw_assets/**/.gitkeep
+
+# Backup labels - folder tetap ada
+backup_manual_labels/**
+!backup_manual_labels/**/
+!backup_manual_labels/**/.gitkeep
+
+# Dataset hasil kurasi - folder tetap ada
+curated_dataset/**
+!curated_dataset/**/
+!curated_dataset/**/.gitkeep
+
+# Dataset final YOLO (gambar & label tetap di lokal)
+final_yolo_dataset/images/**
+!final_yolo_dataset/images/**/
+!final_yolo_dataset/images/**/.gitkeep
+
+final_yolo_dataset/labels/**
+!final_yolo_dataset/labels/**/
+!final_yolo_dataset/labels/**/.gitkeep
+
+# Workspace eksperimen YOLO
+yolo_seg_workspace/images/**
+!yolo_seg_workspace/images/**/
+!yolo_seg_workspace/images/**/.gitkeep
+
+yolo_seg_workspace/labels/**
+!yolo_seg_workspace/labels/**/
+!yolo_seg_workspace/labels/**/.gitkeep
+
+# Output training/plot polygon_assistant (hanya metadata kecil yang diikutkan)
+yolo_seg_workspace/polygon_assistant/*
+!yolo_seg_workspace/polygon_assistant/args.yaml
+!yolo_seg_workspace/polygon_assistant/results.csv
+!yolo_seg_workspace/polygon_assistant/weights/
+yolo_seg_workspace/polygon_assistant/weights/*
+!yolo_seg_workspace/polygon_assistant/weights/.gitkeep
+
+# Model weights, checkpoint, dan hasil training (folder tetap ada)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.bin
+*.xml
+*.weights
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.cache
+*.save
+
+models/**
+!models/**/
+!models/**/.gitkeep
+!models/*/args.yaml
+!models/*/results.csv
+
+weights/**
+!weights/**/
+!weights/**/.gitkeep
+
+# Scripts: hasil runs dan weights lokal
+scripts/runs/**
+!scripts/runs/**/
+!scripts/runs/**/.gitkeep
+
+scripts/weights/**
+!scripts/weights/**/
+!scripts/weights/**/.gitkeep
+
+# C++ build artifacts & library biner ONNX Runtime
+cpp_standalone_test/build/
+cpp_standalone_test/onnxruntime/lib/*
+!cpp_standalone_test/onnxruntime/lib/.gitkeep
+*.o
+*.so
+*.so.*
+*.a
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db

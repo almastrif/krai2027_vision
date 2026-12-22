@@ -1,0 +1,8 @@
+path: /home/almastrif/krai2027_vision/final_yolo_dataset
+train: images/train
+val: images/val
+
+names:
+  0: sky_block
+  1: earth_block_red
+  2: earth_block_blue
